@@ -4,15 +4,15 @@
 
 ---
 
-| Layer | Technology / Library | Purpose in Platform |
+| Layer | Technology / Package | Technical Role |
 | :--- | :--- | :--- |
-| **Web Framework** | **Python 3 + Django** | Core MVC portal, authentication, URL routing, and Django Admin batch actions |
-| **Admin & Forms** | `django-crispy-forms`, Custom Admin Changelist | Rapid Excel upload flows, list filtering, search, and batch generation triggers |
-| **Image Processing** | **OpenCV (`cv2`)**, **Pillow (`PIL`)**, **NumPy** | Template loading, `textbbox` centering, custom `.ttf` rendering, QR compositing, PDF export |
-| **QR Generation** | **`qrcode[pil]`** | Dynamic QR matrix generation embedding participant & credential metadata |
-| **PDF Manipulation** | **`PyPDF2`** (`PdfReader`, `PdfWriter`) | Automated 2-page-pair scorecard splitting from bulk PDF exports |
-| **Spreadsheet Engine** | **`pandas`**, **`openpyxl`** | Batch roster ingestion, column validation, and `.xlsx` export actions |
-| **Transactional Email** | **`mailjet-rest` (API v3.1)** | High-deliverability HTML emails with base64 PDF attachments & inline PNG branding |
-| **Frontend & UI** | HTML5, CSS3, **Bootstrap 5**, Bootstrap Icons | Responsive operator dashboards for upload, split, reconcile, and dispatch stages |
-| **Observability** | Python `logging` (`app.log`), **`tqdm`** | Real-time batch progress bars and persistent audit/error logs |
-| **Database** | SQLite (`db.sqlite3`) | Local relational persistence for user profiles, templates, and certificate registries |
+| **Backend Framework** | **Python 3 + Django** (`>=3.2,<5.0`) | MVC routing, auth (`UserCreationForm` / `AuthenticationForm`), FileSystemStorage, custom Django Admin actions |
+| **Form & UI Layer** | `django-crispy-forms`, `forms_tags.py`, **Bootstrap 5**, Bootstrap Icons | Responsive operator forms and custom changelist actions |
+| **Computer Vision & Imaging** | **OpenCV (`opencv-python`, `opencv-contrib-python`)**, **NumPy**, **Pillow (`PIL`)** | High-res template loading, `BGR↔RGB` conversion, `textbbox` measurement, custom `.ttf` rendering, `250×250` QR compositing, RGB→PDF conversion |
+| **Typography** | *Palatino Linotype Italic*, *Times New Roman*, *Verdana / Bold*, *Martian Mono* | Multi-weight certificate typography rendered at `32–131 px` |
+| **QR Generation** | **`qrcode[pil]`** | Dynamic credential QR encoding (`ERROR_CORRECT_L`) |
+| **PDF Processing** | **`PyPDF2`** (`PdfReader`, `PdfWriter`) | Lossless 2-page-pair scorecard slicing (`[2*i, 2*i+1]`) |
+| **Spreadsheet Engine** | **`pandas`**, **`openpyxl`** | 12-column roster import, 9-column dispatch validation, `.xlsx` admin export |
+| **Email Infrastructure** | **`mailjet-rest` (API v3.1)** | Base64 dual-PDF MIME attachments, inline `ContentID` logo, LinkedIn credential guide |
+| **Observability** | Python `logging` (`logs/app.log`), **`tqdm`** | Persistent audit/error logging and CLI/server batch progress bars |
+| **Persistence** | SQLite (`db.sqlite3`), Django `MEDIA_ROOT` | Relational registry for templates, profiles, and certificate paths |

@@ -4,20 +4,20 @@
 
 ---
 
-## Role: Software & Automation Engineer (NIELIT)
+## Role: Project Engineer & Lead Automation Developer (NIELIT)
 
-Under the **MeitY & NASSCOM FutureSkills PRIME** initiative at **NIELIT**, I designed and built this automated certificate generation, scorecard splitting, and bulk dispatch platform to replace multi-day manual workflows across government officer and student cohorts.
+Under the **MeitY & NASSCOM FutureSkills PRIME** national skilling initiative at **NIELIT**, I designed and implemented this full-stack Django automation platform to eliminate manual certificate preparation, scorecard splitting, and email dispatch bottlenecks across **Government Officer Training (`GOT`)** and **Bootcamp** batches.
 
-### Key Contributions
+### Key Technical Deliverables
 
-1. **Automated Certificate & QR Rendering Engine (`GenerateCard.py` + Django Admin)**
-   - Built the OpenCV/Pillow image pipeline supporting dynamic text width measurement, multi-font typography, `250×250` QR code compositing, and automated RGB→PDF conversion directly from Django Admin selections.
+1. **Pixel-Accurate Certificate & QR Rendering Engine (`GenerateCard.py`)**
+   - Built the hybrid OpenCV + Pillow typesetting pipeline with dynamic `textbbox` centering, multi-font `.ttf` hierarchies, `250×250` QR code compositing, and automated RGB→PDF conversion invoked directly from Django Admin batch actions.
 
-2. **Bulk Scorecard Splitter & Reconciliation System**
-   - Implemented the `PyPDF2` 2-page-pair splitter paired with Excel roster mapping and automated directory reconciliation (`move_files`) with `missing_files_report.txt` verification and PNG cleanup.
+2. **2-Page-Pair PDF Scorecard Splitter & File Reconciliation (`views.py`)**
+   - Implemented `PyPDF2` page-pair slicing aligned against cohort Excel rosters, paired with reverse-split filename normalization (`rsplit("_", 1)`), automated `missing_files_report.txt` diagnostics, and intermediate `.png` garbage collection.
 
-3. **Mailjet v3.1 Bulk Dispatch Pipeline**
-   - Engineered the Excel-driven Mailjet dispatcher with schema validation, regex email filtering, base64 dual-PDF attachment encoding, inline brand imagery, `tqdm` telemetry, and LinkedIn credential-sharing templates.
+3. **Transactional Mailjet v3.1 Bulk Email Dispatcher**
+   - Engineered the Excel-driven Mailjet v3.1 pipeline with schema pre-flight assertions, regex email validation, base64 dual-PDF attachments, inline `ContentID` brand imagery, `tqdm` progress telemetry, and personalized LinkedIn certification onboarding instructions.
 
-4. **Dual-Track Operations (`GOT` & `BOOTCAMP`)**
-   - Tailored isolated workflows for **Government Officer Training (GOT)** and **Bootcamp** cohorts, cutting batch turnaround from days to minutes.
+4. **Dual-Track Architecture (`GOT` & `BOOTCAMP`)**
+   - Delivered isolated, track-tailored Django applications supporting government officials and university/bootcamp cohorts, reducing multi-day batch issuance workflows to minutes.
