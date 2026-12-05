@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="NIELIT FutureSkills PRIME Certificate Generation, QR Verification &amp; Bulk Email Dispatch Engine">
+  <defs>
+    <linearGradient id="bg-fsp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#17153b"/>
+    </linearGradient>
+    <linearGradient id="accent-fsp" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="50%" stop-color="#00d9ff"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <pattern id="grid-fsp" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="16" fill="url(#bg-fsp)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid-fsp)" opacity="0.65"/>
+  <rect x="1" y="1" width="1198" height="318" rx="15" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="1050" cy="75" r="145" fill="#f97316" opacity="0.06"/>
+  <circle cx="160" cy="260" r="135" fill="#00d9ff" opacity="0.07"/>
+  <rect x="64" y="44" width="1072" height="3" rx="1.5" fill="url(#accent-fsp)"/>
+
+  <!-- Badge Pill -->
+  <rect x="64" y="72" width="495" height="30" rx="15" fill="#0f172a" stroke="#f97316" stroke-opacity="0.65"/>
+  <circle cx="84" cy="87" r="4.5" fill="#f97316"/>
+  <text x="100" y="92" fill="#e2e8f0" font-size="12.5" font-weight="700" letter-spacing="0.7" font-family="'SFMono-Regular', Consolas, monospace">NIELIT · MeitY FutureSkills PRIME · NASSCOM GovTech</text>
+
+  <!-- Title -->
+  <text x="64" y="158" fill="#f8fafc" font-size="44" font-weight="800" font-family="'Segoe UI', Arial, sans-serif">Automated Certificate &amp; Dispatch Engine</text>
+  <text x="64" y="198" fill="#00d9ff" font-size="21" font-weight="600" font-family="'Segoe UI', Arial, sans-serif">GOT (Govt. Officer Training) &amp; Bootcamp Tracks — End-to-End GovTech Pipeline</text>
+  <text x="64" y="238" fill="#94a3b8" font-size="16" font-family="'Segoe UI', Arial, sans-serif">Excel Ingestion → QR Generation → OpenCV/Pillow Typesetting → PDF Scorecard Split → Mailjet Bulk Dispatch</text>
+
+  <!-- Metric Pills -->
+  <rect x="64" y="264" width="185" height="28" rx="6" fill="#1e293b"/>
+  <text x="156" y="282" text-anchor="middle" fill="#f97316" font-size="12.5" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">2 Track Engines (GOT/BC)</text>
+  <rect x="262" y="264" width="185" height="28" rx="6" fill="#1e293b"/>
+  <text x="354" y="282" text-anchor="middle" fill="#00d9ff" font-size="12.5" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">Django + OpenCV + PIL</text>
+  <rect x="460" y="264" width="195" height="28" rx="6" fill="#1e293b"/>
+  <text x="557" y="282" text-anchor="middle" fill="#10b981" font-size="12.5" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">PyPDF2 Pair Splitting</text>
+  <rect x="668" y="264" width="205" height="28" rx="6" fill="#1e293b"/>
+  <text x="770" y="282" text-anchor="middle" fill="#a78bfa" font-size="12.5" font-weight="700" font-family="'SFMono-Regular', Consolas, monospace">Mailjet v3.1 Bulk API</text>
+</svg>
